@@ -13,7 +13,7 @@ const productSchema = new mongoose.Schema({
     type: String
   },
   image: {
-    type: String
+    type: String 
   }
 });
 
