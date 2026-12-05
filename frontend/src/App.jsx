@@ -34,8 +34,12 @@ function App() {
    
       <div className="ticks"></div>
       <section id="spacer"></section>
+      <div>
+        <h1>Hi Ajeet Kumar Singh</h1>
+        <p>How are you thanks</p>
+      </div>
     </>
   )
-}
+} 
 
-export default App
+export default App 
